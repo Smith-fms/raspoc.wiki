@@ -46,14 +46,13 @@ Code:
 
 -- Schritt 5:
 Script ausführbar machen:
-
 Code:
-cd raspoc
-sudo chmod +x *
+`cd raspoc`
+`sudo chmod +x *`
 
 -- Schritt 6:
 Autotart:
 Ich verweise dafür auf:
-Code:
+
 [Autostart raspberry pi](http://www.forum-raspberrypi.de/Thread-tutorial-autostart-eines-python-script?pid=24741#pid24741)
 
