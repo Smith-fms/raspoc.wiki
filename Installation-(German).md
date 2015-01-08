@@ -1,5 +1,5 @@
 -- Schritt 1:<br>
-RTL_SDR kompilieren:
+RTL_SDR kompilieren:<br>
 `# Install dependencies`
 `sudo apt-get update `
 `sudo apt-get -y install git cmake build-essential libusb-1.0 qt4-qmake libpulse-dev libx11-dev`
@@ -13,8 +13,8 @@ RTL_SDR kompilieren:
 `cmake ../ -DINSTALL_UDEV_RULES=ON && make && sudo make install `
 `sudo ldconfig`
 
--- Schritt 2:
-
+-- Schritt 2:<br>
+<br>
 Multimon-NG kompilieren und installieren:
 `sudo su -`
 `apt-get install libpulse-dev libx11-dev qt4-qmake git cmake build-essential`
@@ -24,8 +24,8 @@ Multimon-NG kompilieren und installieren:
 `cd build `
 `qmake ../multimon-ng.pro && make && make install`
 
--- Schritt 3:
-Pyton MySQL-Support installieren:
+-- Schritt 3:<br>
+Pyton MySQL-Support installieren:<br>
 (Das raspoc-Script benutzt eine nicht in der Standardversion von Python vorhandene MySQL-Libary welche noch installiert werden muss)
 
 `wget "http://dev.mysql.com/get/Downloads/Connector-Python/mysql-connector-python-1.0.9.tar.gz/from/http://cdn.mysql.com/" -O mysql-connector.tar`
@@ -34,8 +34,8 @@ Pyton MySQL-Support installieren:
 `chmod +x ./setup.py `
 `sudo ./setup.py install`
 
--- Schritt 4:
-Ordner für raspoc anlegen:
+-- Schritt 4:<br>
+Ordner für raspoc anlegen:<br>
 
 `mkdir /home/pi/py-sripte && cd /home/pi/py-sripte`
 `git clone https://github.com/Smith-fms/raspoc.git`
