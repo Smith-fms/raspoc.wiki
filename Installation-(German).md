@@ -26,7 +26,7 @@ Multimon-NG kompilieren und installieren:<br>
 
 -- Schritt 3:<br>
 Pyton MySQL-Support installieren:<br>
-(Das raspoc-Script benutzt eine nicht in der Standardversion von Python vorhandene MySQL-Libary welche noch installiert werden muss)<br><br>
+(Das raspoc-Script benutzt eine nicht in der Standardversion von Python vorhandene MySQL-Libary welche noch installiert werden muss)<br>
 
 `wget "http://dev.mysql.com/get/Downloads/Connector-Python/mysql-connector-python-1.0.9.tar.gz/from/http://cdn.mysql.com/" -O mysql-connector.tar`<br>
 `tar xfv mysql-connector.tar`<br>
