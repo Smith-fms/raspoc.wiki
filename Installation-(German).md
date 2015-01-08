@@ -1,4 +1,4 @@
--- Schritt 1:
+-- Schritt 1:<br>
 RTL_SDR kompilieren:
 `# Install dependencies`
 `sudo apt-get update `
