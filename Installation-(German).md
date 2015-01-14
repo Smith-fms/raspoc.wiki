@@ -47,7 +47,7 @@ Script ausführbar machen:<br>
 `sudo chmod +x *`<br>
 <br>
 -- Schritt 6:
-Testen. 
+Testen. <br>
 `sudo ./multimon_rtl_mysql.py [KANAL] [DEVICENUMBER] [DEMOD1] [DEMOD2] [DEMOD3]`<br>
 (Parameter siehe README)<br>
 <br>
