@@ -46,7 +46,12 @@ Script ausführbar machen:<br>
 `cd raspoc`<br>
 `sudo chmod +x *`<br>
 <br>
--- Schritt 6:<br>
+-- Schritt 6:
+Testen. 
+`sudo ./multimon_rtl_mysql.py [KANAL] [DEVICENUMBER] [DEMOD1] [DEMOD2] [DEMOD3]`<br>
+(Parameter siehe README)<br>
+<br>
+(-- Schritt 7:)<br>
 Autotart:<br>
 Ich verweise dafür auf:<br>
 
